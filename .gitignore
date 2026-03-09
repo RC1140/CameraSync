@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+CameraControl.app/
+CameraControl.iconset/
+*.DS_Store
